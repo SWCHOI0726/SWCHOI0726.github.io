@@ -36,3 +36,172 @@
     "layout/archive",
     "layout/sidebar"
 ;
+
+/* ==========================================
+   SeongWoong Choi | Academic Website
+   Custom Academic Design
+   ========================================== */
+
+/* Typography and background */
+html {
+  font-size: 16px;
+}
+
+body {
+  background: #ffffff;
+  color: #374151;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  line-height: 1.75;
+}
+
+/* Navigation */
+.masthead {
+  background: #ffffff;
+  border-bottom: 2px solid #193e3b;
+}
+
+.greedy-nav {
+  background: #ffffff;
+}
+
+.greedy-nav a {
+  color: #193e3b;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.greedy-nav a:hover {
+  color: #718d7c;
+}
+
+.site-title {
+  font-weight: 700 !important;
+  letter-spacing: -0.5px;
+}
+
+/* Page layout */
+#main {
+  max-width: 1200px;
+  padding-top: 35px;
+}
+
+.page__title {
+  color: #193e3b;
+  font-size: 2rem;
+  letter-spacing: -0.8px;
+  font-weight: 700;
+}
+
+.page__content {
+  font-size: 0.98rem;
+  line-height: 1.8;
+}
+
+.page__content h2 {
+  color: #193e3b;
+  font-size: 1.45rem;
+  margin-top: 2.5rem;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #dce5df;
+}
+
+.page__content h3 {
+  color: #345e50;
+  font-size: 1.15rem;
+}
+
+.page__content a {
+  color: #397b70;
+  text-decoration: none;
+}
+
+.page__content a:hover {
+  text-decoration: underline;
+}
+
+/* Researcher profile */
+.author__name {
+  color: #193e3b;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.author__bio {
+  color: #64766d;
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.author__avatar img {
+  border: 3px solid #e3ebe6;
+  padding: 3px;
+}
+
+.author__urls a {
+  color: #45645a;
+}
+
+/* Research cards */
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 24px 0;
+}
+
+.research-card {
+  background: #f4f6f3;
+  border: 1px solid #e0e7e1;
+  border-radius: 10px;
+  padding: 24px;
+  transition: transform 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.research-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(25, 62, 59, 0.08);
+}
+
+.research-card h3 {
+  margin-top: 0;
+  color: #193e3b;
+}
+
+.research-card p {
+  font-size: 0.9rem;
+  color: #64766d;
+  margin-bottom: 0;
+}
+
+/* Footer */
+.page__footer {
+  background: #193e3b;
+  color: #dce7e0;
+  border-top: none;
+}
+
+.page__footer a,
+.page__footer-follow,
+.page__footer-copyright {
+  color: #dce7e0;
+}
+
+.page__footer-copyright {
+  font-size: 0.75rem;
+}
+
+/* Mobile responsive layout */
+@media (max-width: 768px) {
+  .research-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .page__title {
+    font-size: 1.65rem;
+  }
+
+  #main {
+    padding-top: 20px;
+  }
+}
