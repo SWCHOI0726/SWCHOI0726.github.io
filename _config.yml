@@ -5,9 +5,9 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "mint"
-title                    : "Seongwoong Choi"
+title                    : "SeongWoong Choi"
 title_separator          : "|"
-name                     : &name "Seongwoong Choi"
+name                     : &name "SeongWoong Choi"
 description              : &description "Energy Systems, Economics and Policy"
 url                      : "https://swchoi0726.github.io"
 baseurl                  : ""
@@ -17,7 +17,7 @@ repository               : "SWCHOI0726/SWCHOI0726.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Seongwoong Choi"
+  name             : "SeongWoong Choi"
   pronouns         :
   bio              : "Graduate Researcher | Energy Systems, Economics & Policy"
   location         : "Seoul, South Korea"
