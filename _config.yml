@@ -4,7 +4,7 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-site_theme               : "mint"
+site_theme               : "default"
 title                    : "SeongWoong Choi"
 title_separator          : "|"
 name                     : &name "SeongWoong Choi"
