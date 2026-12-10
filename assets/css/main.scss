@@ -205,3 +205,118 @@ body {
     padding-top: 20px;
   }
 }
+
+/* SeongWoong Choi - Theme compatibility fix */
+
+/* Light mode */
+:root {
+  --global-bg-color: #ffffff;
+  --global-text-color: #374151;
+  --global-masthead-link-color: #193e3b;
+  --global-link-color: #397b70;
+  --global-footer-bg-color: #f7f8f7;
+  --global-border-color: #dce5df;
+}
+
+/* Dark mode */
+html[data-theme="dark"] {
+  --global-bg-color: #151b20;
+  --global-text-color: #dce5e1;
+  --global-masthead-link-color: #c0ded2;
+  --global-link-color: #8bc8b2;
+  --global-footer-bg-color: #1c2528;
+  --global-border-color: #34433e;
+}
+
+/* Synchronize background and text */
+html,
+body {
+  background: var(--global-bg-color) !important;
+  color: var(--global-text-color) !important;
+}
+
+/* Navigation */
+.masthead,
+.masthead__inner-wrap,
+.masthead__menu,
+.masthead__menu-item,
+.greedy-nav,
+.greedy-nav .visible-links,
+.greedy-nav .hidden-links {
+  background: var(--global-bg-color) !important;
+}
+
+.greedy-nav a,
+.greedy-nav #theme-toggle > button,
+.masthead__menu-item.selected a {
+  color: var(--global-masthead-link-color) !important;
+}
+
+.masthead {
+  border-bottom: 1px solid var(--global-border-color);
+}
+
+/* Headings */
+.page__title,
+.page__content h2,
+.page__content h3,
+.author__name {
+  color: var(--global-masthead-link-color) !important;
+}
+
+.page__content,
+.author__bio,
+.author__urls,
+.author__urls a {
+  color: var(--global-text-color) !important;
+}
+
+.page__content a {
+  color: var(--global-link-color);
+}
+
+/* Compact footer */
+.page__footer {
+  position: relative !important;
+  bottom: auto !important;
+  float: none !important;
+  background: var(--global-footer-bg-color) !important;
+  color: var(--global-text-color) !important;
+  border-top: 1px solid var(--global-border-color);
+  margin-top: 40px;
+  padding: 8px 0;
+}
+
+.page__footer footer {
+  margin-top: 0;
+  padding: 12px 24px;
+}
+
+.page__footer-follow {
+  display: none;
+}
+
+.page__footer a,
+.page__footer-copyright {
+  color: var(--global-text-color) !important;
+  font-size: 12px;
+}
+
+body {
+  padding-bottom: 0 !important;
+}
+
+/* Profile photo */
+.author__avatar img {
+  border-radius: 12px;
+  border: 1px solid var(--global-border-color);
+  padding: 0;
+  height: auto;
+}
+
+@media (min-width: 1024px) {
+  .author__avatar img {
+    width: 100%;
+    max-width: 220px;
+  }
+}
