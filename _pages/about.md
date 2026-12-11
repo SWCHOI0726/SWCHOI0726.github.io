@@ -48,6 +48,18 @@ academic exchange, and energy-related research opportunities.
 - **Academic Email:** [hnsn9716@korea.ac.kr](mailto:hnsn9716@korea.ac.kr)
 - **Personal Email:** [hnsn9716@naver.com](mailto:hnsn9716@naver.com)
 ## Recent Activities
+## 한국어 소개 (Korean Profile)
+
+**최성웅 (SeongWoong Choi)**
+
+고려대학교 에너지환경대학원(KU-KIST 그린스쿨) 석사과정
+
+- 주전공: 에너지환경정책
+- 융합전공: 탄소중립기후기술
+- 연구 분야: 에너지경제, 규제정책, 재생에너지, 전력시장, 발전소 유연운전 및 공간정보 분석
+
+현재 국내 태양광 발전사업의 1MW 규제 문턱에서 나타나는
+허가용량 집중 현상(Bunching)을 중심으로 연구하고 있습니다.
 
 <style>
 .recent-grid {
