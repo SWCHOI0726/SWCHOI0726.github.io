@@ -67,10 +67,15 @@ Research Assistant | March 2026 – Present
 
 ## Teaching Experience
 
-**Teaching Assistant — Research Methodology I**  
+**Teaching Assistant — Energy and Environmental Policy Process (GRS740)**  
+Korea University | Fall 2026
+
+- Coordinated student presentations, Policy Puzzle discussions, and course materials.
+
+**Teaching Assistant — Research Methodology I (GRS643)**  
 Korea University | Spring 2026
 
-- English-taught graduate-level course.
+- Supported an English-taught graduate-level research methodology course.
 
 ## Professional Experience
 
