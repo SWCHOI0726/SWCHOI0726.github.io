@@ -12,9 +12,9 @@ tags:
 excerpt: "Presented our ongoing campus accessibility mapping project and collected feedback from wheelchair users during a barrier-free campus tour at Korea University."
 ---
 
-**October 31, 2026 | Korea University, Seoul, South Korea**
+**October 31, 2026 · Korea University, Seoul, South Korea**
 
-![Accessibility Mapping Presentation](/images/2026-10-31-barrier-free-tour-01.webp)
+![Accessibility Mapping Presentation](/images/2026-10-31-barrier-free-tour-01.jpeg)
 
 *Presenting our campus accessibility mapping project.*
 
