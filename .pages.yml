@@ -10,12 +10,14 @@ content:
     filename:
       template: "{year}-{month}-{day}-{title}.md"
       field: create
+
     view:
       fields: [title, date, categories]
       primary: title
       default:
         sort: date
         order: desc
+
     fields:
       - name: title
         label: Title
@@ -42,6 +44,14 @@ content:
             - Professional Experience
             - Teaching
             - Announcements
+
+      - name: header
+        label: Cover Image
+        type: object
+        fields:
+          - name: teaser
+            label: Representative Photo
+            type: image
 
       - name: tags
         label: Keywords
