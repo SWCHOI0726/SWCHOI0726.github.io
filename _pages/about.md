@@ -8,8 +8,6 @@ redirect_from:
 ---
 
 
-## About Me
-
 I am a graduate researcher at Korea University Green School
 (KU-KIST Graduate School of Energy and Environment), pursuing
 a master's degree with a primary major in Energy and
