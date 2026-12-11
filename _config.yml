@@ -1,6 +1,5 @@
-
 # Personal Academic Website
-# Seongwoong Choi
+# SeongWoong Choi
 
 # Basic Site Settings
 locale                   : "en-US"
@@ -8,14 +7,15 @@ site_theme               : "default"
 title                    : "SeongWoong Choi"
 title_separator          : "|"
 name                     : &name "SeongWoong Choi"
-description              : &description "SeongWoong Choi (최성웅) is a graduate researcher at Korea University Green School (고려대학교 에너지환경대학원), focusing on energy economics, regulatory policy, renewable energy, and power system flexibility."url                      : "https://swchoi0726.github.io"
+description              : &description "SeongWoong Choi (최성웅) is a graduate researcher at Korea University Green School (고려대학교 에너지환경대학원), focusing on energy economics, regulatory policy, renewable energy, and power system flexibility."
+url                      : "https://swchoi0726.github.io"
 baseurl                  : ""
 repository               : "SWCHOI0726/SWCHOI0726.github.io"
 
 # Site Author
 author:
   # Biographic information
-  avatar : "경사도 측정 사진.JPG"
+  avatar           : "경사도 측정 사진.JPG"
   name             : "SeongWoong Choi (최성웅)"
   pronouns         :
   bio              : "Graduate Researcher | Energy Systems, Technology, Economics & Policy"
