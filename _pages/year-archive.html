@@ -89,6 +89,34 @@ redirect_from:
     grid-template-columns: 1fr;
   }
 }
+  .activity-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 25px 0;
+}
+
+.activity-filter {
+  padding: 7px 15px;
+  border: 1px solid var(--global-border-color);
+  border-radius: 20px;
+  background: var(--global-bg-color);
+  color: var(--global-text-color);
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.activity-filter:hover,
+.activity-filter.active {
+  background: var(--global-base-color);
+  color: #ffffff;
+  border-color: var(--global-base-color);
+}
+
+.activity-card[hidden] {
+  display: none !important;
+}
 </style>
 
 <p>
@@ -97,6 +125,18 @@ conferences, awards, international engagements,
 and community initiatives.
 </p>
 
+<div class="activity-filters">
+  <button type="button" class="activity-filter active"
+          data-filter="all">All</button>
+
+  {% assign sorted_categories = site.categories | sort %}
+  {% for category in sorted_categories %}
+  <button type="button" class="activity-filter"
+          data-filter="{{ category[0] | escape }}">
+    {{ category[0] }}
+  </button>
+  {% endfor %}
+</div>
 {% assign posts_by_year = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
 
 {% for year in posts_by_year %}
@@ -107,7 +147,8 @@ and community initiatives.
 
 {% for post in year.items %}
 
-<article class="activity-card">
+<article class="activity-card"
+         data-categories="{{ post.categories | join: '|' | escape }}">
 
   {% if post.header.teaser %}
   <a href="{{ post.url | relative_url }}">
@@ -154,3 +195,39 @@ and community initiatives.
 </div>
 
 {% endfor %}
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const filters = document.querySelectorAll(".activity-filter");
+  const cards = document.querySelectorAll(".activity-card");
+
+  filters.forEach(function (button) {
+    button.addEventListener("click", function () {
+      const selected = button.dataset.filter;
+
+      filters.forEach(function (item) {
+        item.classList.remove("active");
+      });
+
+      button.classList.add("active");
+
+      cards.forEach(function (card) {
+        const categories = card.dataset.categories.split("|");
+        card.hidden = selected !== "all" &&
+                      !categories.includes(selected);
+      });
+
+      document.querySelectorAll(".activity-grid").forEach(function (grid) {
+        const visible = grid.querySelectorAll(".activity-card:not([hidden])");
+        const year = grid.previousElementSibling;
+
+        grid.hidden = visible.length === 0;
+
+        if (year && year.classList.contains("activity-year")) {
+          year.hidden = visible.length === 0;
+        }
+      });
+    });
+  });
+});
+</script>
