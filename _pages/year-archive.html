@@ -84,12 +84,9 @@ redirect_from:
   border-bottom: 1px solid var(--global-border-color);
 }
 
-@media (max-width: 600px) {
-  .activity-grid {
-    grid-template-columns: 1fr;
-  }
-}
-  .activity-filters {
+/* Category filters */
+
+.activity-filters {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
@@ -114,8 +111,16 @@ redirect_from:
   border-color: var(--global-base-color);
 }
 
-.activity-card[hidden] {
+.activity-card[hidden],
+.activity-grid[hidden],
+.activity-year[hidden] {
   display: none !important;
+}
+
+@media (max-width: 600px) {
+  .activity-grid {
+    grid-template-columns: 1fr;
+  }
 }
 </style>
 
@@ -126,17 +131,29 @@ and community initiatives.
 </p>
 
 <div class="activity-filters">
-  <button type="button" class="activity-filter active"
-          data-filter="all">All</button>
+
+  <button type="button"
+          class="activity-filter active"
+          data-filter="all"
+          aria-pressed="true">
+    All
+  </button>
 
   {% assign sorted_categories = site.categories | sort %}
+
   {% for category in sorted_categories %}
-  <button type="button" class="activity-filter"
-          data-filter="{{ category[0] | escape }}">
+
+  <button type="button"
+          class="activity-filter"
+          data-filter="{{ category[0] | escape }}"
+          aria-pressed="false">
     {{ category[0] }}
   </button>
+
   {% endfor %}
+
 </div>
+
 {% assign posts_by_year = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
 
 {% for year in posts_by_year %}
@@ -151,12 +168,14 @@ and community initiatives.
          data-categories="{{ post.categories | join: '|' | escape }}">
 
   {% if post.header.teaser %}
+
   <a href="{{ post.url | relative_url }}">
     <img class="activity-image"
          src="{{ post.header.teaser | relative_url }}"
          alt="{{ post.title | escape }}"
          loading="lazy">
   </a>
+
   {% endif %}
 
   <div class="activity-content">
@@ -166,9 +185,11 @@ and community initiatives.
     </div>
 
     {% for category in post.categories %}
+
     <span class="activity-category">
       {{ category }}
     </span>
+
     {% endfor %}
 
     <h3 class="activity-title">
@@ -198,26 +219,35 @@ and community initiatives.
 
 <script>
 document.addEventListener("DOMContentLoaded", function () {
+
   const filters = document.querySelectorAll(".activity-filter");
   const cards = document.querySelectorAll(".activity-card");
 
   filters.forEach(function (button) {
+
     button.addEventListener("click", function () {
+
       const selected = button.dataset.filter;
 
       filters.forEach(function (item) {
         item.classList.remove("active");
+        item.setAttribute("aria-pressed", "false");
       });
 
       button.classList.add("active");
+      button.setAttribute("aria-pressed", "true");
 
       cards.forEach(function (card) {
+
         const categories = card.dataset.categories.split("|");
+
         card.hidden = selected !== "all" &&
                       !categories.includes(selected);
+
       });
 
       document.querySelectorAll(".activity-grid").forEach(function (grid) {
+
         const visible = grid.querySelectorAll(".activity-card:not([hidden])");
         const year = grid.previousElementSibling;
 
@@ -226,8 +256,12 @@ document.addEventListener("DOMContentLoaded", function () {
         if (year && year.classList.contains("activity-year")) {
           year.hidden = visible.length === 0;
         }
+
       });
+
     });
+
   });
+
 });
 </script>
