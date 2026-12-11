@@ -42,6 +42,13 @@ design and renewable energy investment decisions.
 
 **Korea University** (2026–2028, Expected)
 
+## Contact
+
+I welcome inquiries regarding research collaboration,
+academic exchange, and energy-related research opportunities.
+
+- **Academic Email:** [hnsn9716@korea.ac.kr](mailto:hnsn9716@korea.ac.kr)
+- **Personal Email:** [hnsn9716@naver.com](mailto:hnsn9716@naver.com)
 - Graduate School of Energy and Environment (Green School)
 - Primary Major: Energy and Environmental Policy
 - Convergence Major: Carbon Neutral Climate Technology
