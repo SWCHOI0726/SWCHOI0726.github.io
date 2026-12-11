@@ -10,6 +10,14 @@ redirect_from:
 {% include base_path %}
 
 *Last updated: December 2026*
+<p>
+  <a href="/files/CV_SeongWoong_Choi.pdf"
+     class="btn btn--primary"
+     target="_blank"
+     rel="noopener noreferrer">
+    <i class="fas fa-file-pdf"></i> Download CV (PDF)
+  </a>
+</p>
 
 ## Education
 
