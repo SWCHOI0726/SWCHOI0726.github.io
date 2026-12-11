@@ -8,47 +8,44 @@ redirect_from:
 ---
 
 
-I am a graduate researcher at Korea University Green School (Graduate School of Energy and Environment), pursuing a Master's degree in Energy and Environmental Policy.
+## About Me
 
-My research lies at the intersection of energy systems, economics, and regulatory policy. With an academic background in Earth and Environmental Sciences, I am particularly interested in integrating scientific knowledge, quantitative analysis, and policy research to address challenges in the clean energy transition.
+I am a graduate researcher at Korea University Green School
+(KU-KIST Graduate School of Energy and Environment), pursuing
+a master's degree with a primary major in Energy and
+Environmental Policy and a convergence major in Carbon
+Neutral Climate Technology.
+
+My research lies at the intersection of energy systems,
+technology, economics, and regulatory policy. With an
+academic background in Earth and Environmental Sciences,
+I integrate scientific knowledge, quantitative methods,
+and policy analysis to address challenges in the clean
+energy transition.
+
+My current primary research examines solar PV capacity
+bunching around the 1 MW regulatory threshold in South
+Korea, focusing on the relationship between regulatory
+design and renewable energy investment decisions.
 
 ## Research Interests
 
-- Energy Systems and Policy
-- Energy Economics and Regulatory Design
-- Renewable Energy Investment and Deployment
-- Electricity Markets and Power Plant Flexibility
+- Energy Economics and Regulatory Policy
+- Renewable Energy Deployment and Investment
+- Electricity Markets and Power System Flexibility
 - Geospatial Analysis and Energy Modeling
+- Energy Transition and Carbon Neutrality
 - Energy Resilience and Disaster Risk Reduction
-
-## Selected Research Projects
-
-### Regulatory Thresholds and Solar PV Capacity Bunching
-
-Empirical analysis of solar PV licensing data in South Korea, examining the relationship between regulatory thresholds and renewable energy investment decisions.
-
-### SOLARIS
-
-Development of a geospatial analytical framework for assessing solar PV potential, integrating geographic information systems, solar irradiance data, and LiDAR-based spatial analysis.
-
-### Electricity Markets and Power Plant Flexibility
-
-Research interests in power system flexibility, market incentives, regulatory frameworks, and compensation mechanisms for the energy transition.
-
-### Energy Resilience and International Cooperation
-
-Research interests in the intersection of energy infrastructure, climate-related disasters, and humanitarian response, with a particular focus on Southeast Asia.
+- Sustainable Aviation Fuels (SAF)
 
 ## Education
 
-**Korea University**  
-M.S. Candidate in Energy and Environmental Policy  
-2026 – Present
+**Korea University** (2026–2028, Expected)
 
-**Korea University**  
-B.S. in Earth and Environmental Sciences
+- Graduate School of Energy and Environment (Green School)
+- Primary Major: Energy and Environmental Policy
+- Convergence Major: Carbon Neutral Climate Technology
 
-## Academic Activities
+**Korea University** (2015–2025)
 
-I use this website to document my research projects, academic publications, conference presentations, professional activities, and international research collaborations.
-
+- B.S. in Earth and Environmental Sciences
