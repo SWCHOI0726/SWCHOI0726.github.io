@@ -320,3 +320,37 @@ body {
     max-width: 220px;
   }
 }
+/* Mobile profile improvement */
+
+@media screen and (max-width: 767px) {
+
+  .author__avatar {
+    width: 95px !important;
+    vertical-align: middle;
+  }
+
+  .author__avatar img {
+    width: 95px !important;
+    max-width: 95px !important;
+    height: auto !important;
+    border-radius: 8px !important;
+    padding: 0 !important;
+  }
+
+  .author__content {
+    padding-left: 15px !important;
+    padding-right: 10px !important;
+    vertical-align: middle;
+  }
+
+  .author__name {
+    font-size: 17px !important;
+    line-height: 1.4 !important;
+  }
+
+  .author__bio {
+    font-size: 12px !important;
+    line-height: 1.5 !important;
+  }
+
+}
