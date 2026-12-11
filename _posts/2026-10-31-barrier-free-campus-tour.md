@@ -1,6 +1,8 @@
 ---
 title: "Barrier-Free Campus Tour and Accessibility Mapping"
 date: 2026-10-31
+header:
+  teaser: /images/2026-10-31-barrier-free-tour-01.jpeg
 categories:
   - Community Engagement
 tags:
