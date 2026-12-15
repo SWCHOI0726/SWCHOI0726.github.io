@@ -8,6 +8,9 @@ main:
   - title: "Conferences & Talks"
     url: /talks/
 
+  - title: "Engagement"
+    url: /engagement/
+
   - title: "News & Activities"
     url: /year-archive/
 
